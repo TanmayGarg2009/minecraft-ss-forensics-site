@@ -1,0 +1,13 @@
+{
+  "version": "v4.0.0",
+  "repo": "TanmayGarg2009/minecraft-ss-forensics",
+  "publishedAt": "2026-12-20",
+  "checksums": {
+    "MinecraftSsForensics.exe": "2b86527b753156b98389997297b36c5d8c17cce7bf4d5ef4489a3c618f2052fb",
+    "MinecraftSsForensics-v4.0.0-linux-x64": "f05259cd2b5f04480f3ee6cba403edc7630f9b5ce0b7bebde600d520fddb03d5",
+    "MinecraftSsForensics-v4.0.0-osx-arm64": "e889f13613bec0d12ace642bd7fa31c1765c84899be5374495cd8fe9e3c076dc",
+    "MinecraftSsForensics-v4.0.0-osx-x64": "aca2bed9c35e1c865e1135dca73e6eec36a5bee9e5524b1bf526e8100bd4ce89",
+    "MinecraftSsForensics-v4.0.0-win-x64.exe": "2b86527b753156b98389997297b36c5d8c17cce7bf4d5ef4489a3c618f2052fb",
+    "MinecraftSsLauncher.exe": "2814fdeff0d2a4a67d1574dc140cd340d753dbd1e4ba10dafd0017873e7858f6"
+  }
+}

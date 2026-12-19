@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Minecraft SS Forensics — Downloads, Guides &amp; Knowledge Base</title>
+    <meta
+      name="description"
+      content="Read-only, cross-platform Minecraft screenshare forensics scanner, verification guides, bypass knowledge base, and companion tools."
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('ss-theme');
+          var theme = saved || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#app">Skip to content</a>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="#/">
+          <svg class="brand-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 2L4 5v6c0 5.5 3.8 10.7 8 12 4.2-1.3 8-6.5 8-12V5l-8-3z" />
+            <path d="M9 12l2 2 4-4" />
+          </svg>
+          <span>Minecraft SS Forensics</span>
+        </a>
+
+        <nav class="site-nav" aria-label="Primary">
+          <a href="#/" data-route="/">Downloads</a>
+          <a href="#/guides" data-route="/guides">Guides</a>
+          <a href="#/kb" data-route="/kb">Knowledge Base</a>
+          <a href="#/tools" data-route="/tools">Tools</a>
+        </nav>
+
+        <div class="header-actions">
+          <a
+            class="icon-link"
+            href="https://github.com/TanmayGarg2009/minecraft-ss-forensics"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Scanner repository on GitHub"
+          >
+            GitHub
+          </a>
+          <button type="button" id="theme-toggle" class="theme-btn" aria-label="Toggle color theme">
+            Theme
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="app" class="container" tabindex="-1"></main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span>Read-only local forensics for Windows, macOS, and Linux. No tokens read, no system settings modified.</span>
+        <span class="footer-links">
+          <a href="https://github.com/TanmayGarg2009/minecraft-ss-forensics/releases" target="_blank" rel="noopener noreferrer">Releases</a>
+          <a href="#/kb">Knowledge Base</a>
+          <a href="#/tools">Read-Only Tools</a>
+        </span>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
