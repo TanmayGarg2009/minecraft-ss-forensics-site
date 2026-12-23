@@ -89,12 +89,13 @@ export function renderGuides(container) {
           </div>
 
           <div class="callout" style="margin-top:16px">
-            <strong>Avoiding false bans:</strong>
+            <strong>Two-tier evidence grading &amp; avoiding false bans (v5.0.0):</strong>
             <ul>
-              <li>A filename match, cloud-sync folder, or FAT32 USB drive is <strong>never</strong> standalone proof of cheating.</li>
-              <li>Hash-verified Modrinth/CurseForge mods and validly Authenticode-signed GPU drivers (<code>DriverStore\FileRepository</code>) are automatically whitelisted.</li>
-              <li>PowerShell Event <code>4104</code> flags include the exact matching line tagged <code>[Read-Only Text Search]</code> vs. <code>[Execution/Download Context]</code> so harmless greps are never confused with loaders.</li>
-              <li>Correlate timestamps in 12-hour IST alongside the session offset (<code>+Xm vs javaw</code>) across USN, Prefetch, BAM, Defender, and rotated logs.</li>
+              <li><strong>Verified Proof</strong> (file content, Modrinth/CurseForge hash, dual-mapping bytecode/Mixin hits, recovered VSS/MFT bytes, Amcache SHA-1, Defender/CI hashes, SRUM, or live <code>javaw.exe</code> Metaspace/CoW scars) is strictly separated from <strong>Unverified Historical Leads</strong> (filename/metadata-only USN, <code>RecentDocs</code>, <code>OpenSavePidlMRU</code>, Prefetch, or ShimCache entries with no surviving bytes).</li>
+              <li><strong>Recency decay &amp; &lt;30% cap:</strong> Older artifacts decay across <em>Active Session</em>, <em>&lt;24h</em>, <em>&lt;7d</em>, <em>&lt;30d</em>, and <em>&gt;30d</em> tiers. Uncorroborated weak/filename-only signals (MRU/LNK, clean unverified mods, non-MC temp installers, audit utilities) are hard-capped below <strong>30%</strong> so noisy clean PCs cannot reach High or Very High.</li>
+              <li><strong>Systemic whitelisting:</strong> Hash-verified Modrinth/CurseForge mods, renamed genuine mods, duplicate mod IDs, benign OS/cloud ADS streams, known screenshare/audit tools (<code>Audit/SS Utility</code>), and validly Authenticode-signed trusted-publisher binaries (Microsoft, Intel, NVIDIA, AMD, Google, Discord, Roblox, Valve, JetBrains, HWiNFO, Logitech, Razer, Corsair — excluding BYOVD drivers) are automatically downgraded to Informational.</li>
+              <li><strong>Boundary &amp; context matching:</strong> Short/ambiguous words (<code>echo</code>, <code>onyx</code>, <code>rise</code>, <code>nova</code>, <code>flux</code>, etc.) only match with Minecraft/mod context or compound cheat qualifiers, and PowerShell Event <code>4104</code> flags include the exact matching line tagged <code>[Read-Only Text Search]</code> vs. <code>[Execution/Download Context]</code>.</li>
+              <li>Correlate timestamps in 12-hour IST alongside the session offset (<code>+Xm vs javaw</code>) across USN, Prefetch, BAM, Defender, SRUM, and compressed <code>.log.gz</code> session logs before taking action.</li>
             </ul>
           </div>
         </section>

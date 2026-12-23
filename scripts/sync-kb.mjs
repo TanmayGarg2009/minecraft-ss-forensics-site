@@ -39,17 +39,29 @@ if (fs.existsSync(bundleSource)) {
 if (fs.existsSync(checksumSource)) {
   const raw = fs.readFileSync(checksumSource, 'utf8').replace(/^\uFEFF/, '');
   const checksums = {};
+  let detectedVersion = 'v5.0.0';
   for (const line of raw.split(/\r?\n/)) {
     const match = line.trim().match(/^([0-9a-fA-F]{64})\s+\*?(\S+)$/);
-    if (match) checksums[match[2]] = match[1].toLowerCase();
+    if (match) {
+      checksums[match[2]] = match[1].toLowerCase();
+      const verMatch = match[2].match(/^MinecraftSsForensics-(v\d+\.\d+\.\d+)-win-x64\.exe$/);
+      if (verMatch) detectedVersion = verMatch[1];
+    }
+  }
+  let publishedAt = new Date().toISOString().slice(0, 10);
+  if (fs.existsSync(bundleSource)) {
+    try {
+      const bundle = JSON.parse(fs.readFileSync(bundleSource, 'utf8').replace(/^\uFEFF/, ''));
+      if (bundle?.generatedAt) publishedAt = bundle.generatedAt;
+    } catch {}
   }
   fs.writeFileSync(
     path.join(dataDir, 'release-fallback.json'),
     JSON.stringify(
       {
-        version: 'v4.0.0',
+        version: detectedVersion,
         repo: 'TanmayGarg2009/minecraft-ss-forensics',
-        publishedAt: '2026-12-20',
+        publishedAt,
         checksums
       },
       null,
@@ -57,5 +69,5 @@ if (fs.existsSync(checksumSource)) {
     ) + '\n',
     'utf8'
   );
-  console.log('Synced release-fallback.json');
+  console.log(`Synced release-fallback.json (${detectedVersion}, ${publishedAt})`);
 }

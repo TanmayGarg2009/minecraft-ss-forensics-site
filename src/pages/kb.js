@@ -136,7 +136,7 @@ export function renderKb(container) {
               <p><strong>How it works:</strong> ${escapeHtml(b.howItWorks)}</p>
               ${
                 (b.automatedIndicators || []).length
-                  ? `<div><strong>Detected automatically in v4.0.0:</strong><div class="rule-list">${b.automatedIndicators.map((r) => `<span class="rule-chip">${escapeHtml(r)}</span>`).join('')}</div></div>`
+                  ? `<div><strong>Detected automatically in v5.0.0:</strong><div class="rule-list">${b.automatedIndicators.map((r) => `<span class="rule-chip">${escapeHtml(r)}</span>`).join('')}</div></div>`
                   : ''
               }
               ${
