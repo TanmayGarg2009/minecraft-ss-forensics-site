@@ -17,7 +17,7 @@ function detectOs() {
 }
 
 function getPlatformConfig(os, version, checksums) {
-  const tag = version || 'v5.0.0';
+  const tag = version || 'v5.1.0';
   const winVer = `MinecraftSsForensics-${tag}-win-x64.exe`;
   const macArm = `MinecraftSsForensics-${tag}-osx-arm64`;
   const macX64 = `MinecraftSsForensics-${tag}-osx-x64`;
@@ -146,7 +146,7 @@ function renderFallbackReleases() {
         <span class="badge">${escapeHtml(fallbackData.publishedAt)}</span>
       </summary>
       <div class="entry-body">
-        <p>Two-tier evidence grading (Verified Proof vs. Unverified Historical Leads), recency-weighted scoring with a &lt;30% cap on uncorroborated filename-only traces, live HotSpot Metaspace &amp; CoW <code>.text</code> scanning, dual-mapping bytecode rules (1.20.4–1.21.11 + 26.1+), VSS/raw <code>$MFT</code>/Amcache/SRUM read-only recovery, cross-platform support (Windows, macOS, Linux), embedded Knowledge Base (${bypassesData.entries.length} bypasses, ${cheatsData.families.length} cheat families, ${osGuidesData.guides.length} OS guides, ${toolsData.tools.length} read-only tools), and systemic false-positive guardrails.</p>
+        <p>Universal multi-launcher discovery (OneClient <code>clusters/</code> + <code>hotwire/added</code>, GDLauncher Carbon/Next, XMCL, HMCL, PCL2, Salwyrr, multi-drive roots, dynamic runtime sibling walking), per-instance <strong>Hack Loaded?</strong> verdicts (<code>YES - VERIFIED LOADED</code> / <code>POSSIBLE - REVIEW</code> / <code>NO - CLEAN</code> / <code>UNVERIFIED</code>), Active vs. Historical/External risk split with exact point breakdown, fixed HotSpot Metaspace <code>maxLoaders</code> (256 → 8,192), eliminated false-positive <code>99%</code> spikes on <code>SetThreadContext</code>/<code>Windows.old</code>/OS Prefetch apps/glued installers/clean <code>$MFT</code> copies, and synced Knowledge Base (${bypassesData.entries.length} bypasses, ${cheatsData.families.length} cheat families, ${osGuidesData.guides.length} OS guides, ${toolsData.tools.length} tools).</p>
         <div class="table-wrap">
           <table>
             <thead><tr><th>Asset</th><th>SHA-256</th></tr></thead>
