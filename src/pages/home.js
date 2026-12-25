@@ -17,7 +17,7 @@ function detectOs() {
 }
 
 function getPlatformConfig(os, version, checksums) {
-  const tag = version || 'v5.1.1';
+  const tag = version || 'v5.2.0';
   const winVer = `MinecraftSsForensics-${tag}-win-x64.exe`;
   const macArm = `MinecraftSsForensics-${tag}-osx-arm64`;
   const macX64 = `MinecraftSsForensics-${tag}-osx-x64`;
