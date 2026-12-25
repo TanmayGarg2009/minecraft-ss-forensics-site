@@ -1,13 +1,13 @@
 {
-  "version": "v5.2.0",
+  "version": "v5.3.0",
   "repo": "TanmayGarg2009/minecraft-ss-forensics",
   "publishedAt": "2026-12-23",
   "checksums": {
-    "MinecraftSsForensics.exe": "4698c453688d4609df209ff9e8b8bc91fa9228f8ca652654b4a15fe606a4edba",
-    "MinecraftSsForensics-v5.2.0-linux-x64": "3ee38b20b891d7c60ae20dbaa7490a6bbd62cf83c1dc1066c7f5e3b2fe91575c",
-    "MinecraftSsForensics-v5.2.0-osx-arm64": "55c3567481b3dc3526d2c8ab6e22cd850c7f4eb493fb96ddf28b03d8582f32f8",
-    "MinecraftSsForensics-v5.2.0-osx-x64": "3aca759ae5ea3aa38c485f66938f5371ab579886cb30b899a3cb87d65b7a5882",
-    "MinecraftSsForensics-v5.2.0-win-x64.exe": "4698c453688d4609df209ff9e8b8bc91fa9228f8ca652654b4a15fe606a4edba",
-    "MinecraftSsLauncher.exe": "595597fbf7b7725718626b7f02ec3e0811f9d9d41e6aa04c6d1d48a047605748"
+    "MinecraftSsForensics.exe": "45ce7bc65d94b8d6df874db42bbb38e789fb774ad7defd2985510653a56ccba3",
+    "MinecraftSsForensics-v5.3.0-linux-x64": "ffd9acd4bd6a22881a031461c9a8cd2386e02c76a443028663636cb326d74354",
+    "MinecraftSsForensics-v5.3.0-osx-arm64": "d38e9f3ba7199cc37cc5b8ca6ddd75dca032202c708c465bae7b184b97c2d683",
+    "MinecraftSsForensics-v5.3.0-osx-x64": "d6921d5383e82897c9ebddbf78dae2b08a4e278cb89bad59fda756544993974c",
+    "MinecraftSsForensics-v5.3.0-win-x64.exe": "45ce7bc65d94b8d6df874db42bbb38e789fb774ad7defd2985510653a56ccba3",
+    "MinecraftSsLauncher.exe": "9799b6a420937cc7451f53311d7114a2358fc815a17a9d948b26454429a2280f"
   }
 }
